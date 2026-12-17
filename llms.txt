@@ -2,7 +2,7 @@
 
 > Zero-dependency Node CLI that writes a one-page markdown history brief for a single file (or line range) from `git log` and `git blame`: reverts, fix bursts, constraints quoted from commit bodies, files that usually change together, line ownership and a short timeline. Built so coding agents stop re-making changes that were already reverted.
 
-Run in any git repo, no install: `npx -y git-backstory <path>`. Node 18+ and git. Read-only: never writes to the repo, never uses the network, no API key.
+Run in any git repo, no install: `npx -y git-backstory <path>`. Node 22+ and git. Read-only: never writes to the repo, never uses the network, no API key.
 
 ## Usage
 
