@@ -1,6 +1,6 @@
 # git-backstory — agent notes
 
-Zero-dependency Node CLI. Reads `git log`/`git blame` for one file and renders a short markdown brief. ESM, Node 18+.
+Zero-dependency Node CLI. Reads `git log`/`git blame` for one file and renders a short markdown brief. ESM, Node 22+.
 
 ## Commands
 

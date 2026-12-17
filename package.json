@@ -1,6 +1,6 @@
 {
   "name": "git-backstory",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "The backstory of a file, in one page, for whoever has to change it next: reverts, fix bursts, reasons from commit bodies, co-changed files and owners, from git log and git blame. Zero dependencies.",
   "type": "module",
   "bin": {
@@ -15,7 +15,7 @@
     "skills"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "scripts": {
     "test": "node --test test/analyze.test.js test/cli.test.js test/untrusted-repo.test.js",
